@@ -2,6 +2,7 @@ package com.programacion.distribuida.web03;
 
 import io.helidon.config.Config;
 import io.helidon.dbclient.DbClient;
+import io.helidon.http.media.jsonb.JsonbSupport;
 import io.helidon.webserver.WebServer;
 import io.helidon.webserver.http.ServerRequest;
 import io.helidon.webserver.http.ServerResponse;
@@ -56,6 +57,8 @@ public class Web03Main {
 
         WebServer.builder()
                 .config(configHttp)
+                .mediaContext(ctx->
+                        ctx.addMediaSupport(JsonbSupport.create()))
                 .routing(it -> it
                         .get("/books", Web03Main::handleBooks)
                 )

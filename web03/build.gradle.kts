@@ -26,6 +26,9 @@ dependencies {
     implementation("io.helidon.dbclient:helidon-dbclient-hikari:$helidonVersion")
     implementation("org.postgresql:postgresql:42.7.4")
 }
+tasks.shadowJar {
+    mergeServiceFiles()
+}
 tasks.jar{
     manifest {
         attributes["Main-Class"] = "com.programacion.distribuida.web03.Web03Main"
