@@ -16,6 +16,12 @@ public class Web03Main {
                 .config(configDb)
                 .build();
 
+        dbClient.execute()
+                .createQuery("select * from books")
+                .execute()
+                .map(row->row.column("title").getString())
+                .forEach(System.out::println);
+
         WebServer.builder()
                 //.port(8080)
                 .config(configHttp)
