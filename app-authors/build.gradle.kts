@@ -10,6 +10,7 @@ version = "unspecified"
 repositories {
     mavenCentral()
 }
+
 val quarkusVersion = "3.40.1.1"
 
 java {
@@ -18,11 +19,20 @@ java {
 }
 
 dependencies {
+    // Quarkus BOM
+    implementation(enforcedPlatform("io.quarkus.platform:quarkus-bom:$quarkusVersion"))
 
+    // CDI
+    implementation("io.quarkus:quarkus-arc")
+
+    // REST
+    implementation("io.quarkus:quarkus-rest")
+
+    // JSON-B
+    implementation("io.quarkus:quarkus-rest-jsonb")
 }
 
 tasks.withType<JavaCompile> {
     options.encoding = "UTF-8"
     options.compilerArgs.add("-parameters")
 }
-
