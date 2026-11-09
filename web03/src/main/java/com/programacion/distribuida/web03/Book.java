@@ -5,6 +5,7 @@ import lombok.Data;
 
 @Builder
 @Data
+
 public class Book {
     private String isbn;
     private String title;
