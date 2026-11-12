@@ -24,6 +24,10 @@ dependencies {
 
     // CDI
     implementation("io.quarkus:quarkus-arc")
+    //JPA
+    implementation("io.quarkus:quarkus-hibernate-orm-panache:3.40.1.2")
+    implementation("io.quarkus:quarkus-hibernate-orm:3.40.1.2")
+    implementation("io.quarkus:quarkus-jdbc-postgresql:3.40.1.2")
 
     // REST
     implementation("io.quarkus:quarkus-rest")
