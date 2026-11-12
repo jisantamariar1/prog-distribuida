@@ -8,5 +8,6 @@ public class TestConfigRest {
     @GET
     public String test() {
         return "";
+
     }
 }
