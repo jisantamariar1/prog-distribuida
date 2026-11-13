@@ -1,0 +1,23 @@
+package com.programacion.distribuida.books.db;
+
+
+import jakarta.persistence.Entity;
+import jakarta.persistence.OneToOne;
+import jakarta.persistence.Table;
+import lombok.ToString;
+
+import java.math.BigDecimal;
+@Table(name = "books")
+@Entity
+@ToString
+public class Books {
+    @Id
+    private String isbn;
+
+    private String title;
+
+    private BigDecimal price;
+
+    @OneToOne(mappedBy = "book")
+    private Inventory inventory;
+}
