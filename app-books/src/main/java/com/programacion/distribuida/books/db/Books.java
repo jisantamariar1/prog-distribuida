@@ -5,12 +5,17 @@ import jakarta.persistence.Entity;
 import jakarta.persistence.Id;
 import jakarta.persistence.OneToOne;
 import jakarta.persistence.Table;
+import lombok.Getter;
+import lombok.Setter;
 import lombok.ToString;
 
 import java.math.BigDecimal;
-@Table(name = "books")
 @Entity
+@Table(name = "books")
 @ToString
+@Getter
+@Setter
+
 public class Books {
     @Id
     private String isbn;

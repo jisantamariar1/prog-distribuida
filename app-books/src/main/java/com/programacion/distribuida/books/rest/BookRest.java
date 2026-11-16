@@ -1,5 +1,6 @@
 package com.programacion.distribuida.books.rest;
 
+import com.programacion.distribuida.books.dtos.BooksDto;
 import com.programacion.distribuida.books.repo.BookRespository;
 import jakarta.inject.Inject;
 import jakarta.ws.rs.*;
@@ -22,8 +23,9 @@ public class BookRest {
     }
 
     @GET
-    public List<Book> findAll() {
-        return bookRespository.listAll();
+    public List<BooksDto> findAll() {
+
+        return bookRespository.findAll();
     }
 
     @GET
