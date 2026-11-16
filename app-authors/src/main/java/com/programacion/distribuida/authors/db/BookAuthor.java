@@ -15,7 +15,7 @@ public class BookAuthor {
     private BookAuthorId id;
 
     @ManyToOne
-    @JoinColumn(name = "authors_id", insertable = false, updatable = false);
+    @JoinColumn(name = "authors_id", insertable = false, updatable = false)
     @ToString.Exclude
     private  Author author;
 }

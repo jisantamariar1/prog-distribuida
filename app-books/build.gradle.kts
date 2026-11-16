@@ -32,8 +32,13 @@ dependencies {
     // REST
     implementation("io.quarkus:quarkus-rest")
 
+
     // JSON-B
     implementation("io.quarkus:quarkus-rest-jsonb")
+
+    //REST Client
+    implementation("io.quarkus:quarkus-rest-client-jsonb")
+    implementation("io.quarkus:quarkus-rest-client")
 }
 
 tasks.withType<JavaCompile> {
