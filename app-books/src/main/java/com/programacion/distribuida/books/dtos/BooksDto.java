@@ -19,7 +19,7 @@ public class BooksDto  {
     BigDecimal price;
 
     Integer inventorySold;
-    Integer inventorySupplied;
+    Integer inventorySupplier;
 
     private List<AuthorDto> authors;
 }

@@ -19,5 +19,5 @@ public class Inventory {
 
     private Integer sold;
 
-    private Integer supplied;
+    private Integer supplier;
 }
