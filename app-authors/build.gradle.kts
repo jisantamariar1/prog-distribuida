@@ -24,6 +24,10 @@ dependencies {
 
     // CDI
     implementation("io.quarkus:quarkus-arc")
+
+    //Control de cambios DB
+    implementation("org.flywaydb:flyway-database-postgresql:13.12.2")
+    implementation("io.quarkus:quarkus-flyway")
     //JPA
     implementation("io.quarkus:quarkus-hibernate-orm-panache:3.40.1.2")
     implementation("io.quarkus:quarkus-hibernate-orm:3.40.1.2")
