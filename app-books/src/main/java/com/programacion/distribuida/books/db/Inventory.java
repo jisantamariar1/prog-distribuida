@@ -1,5 +1,6 @@
 package com.programacion.distribuida.books.db;
 
+import jakarta.json.bind.annotation.JsonbTransient;
 import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.Setter;
@@ -15,6 +16,7 @@ public class Inventory {
     @OneToOne
     @JoinColumn(name = "book_isbn", referencedColumnName = "isbn", nullable = false)
     @ToString.Exclude
+    @JsonbTransient
     private Books book;
 
     @Column(name = "sold", nullable = false)

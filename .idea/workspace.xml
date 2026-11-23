@@ -4,27 +4,13 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="55031f94-debc-4e32-881a-96330266a424" name="Changes" comment="correcion web01">
-      <change afterPath="$PROJECT_DIR$/.idea/dataSources.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/data_source_mapping.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/sqldialects.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/schema_books.sql" afterDir="false" />
+    <list default="true" id="55031f94-debc-4e32-881a-96330266a424" name="Changes" comment="alineacion con DB">
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources.local.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources.local.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources/a9a44348-be27-4051-96d7-ea3059ced269.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources/a9a44348-be27-4051-96d7-ea3059ced269.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/dataSources/data_sources_history.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources/data_sources_history.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app-authors/src/main/java/com/programacion/distribuida/authors/db/Author.java" beforeDir="false" afterPath="$PROJECT_DIR$/app-authors/src/main/java/com/programacion/distribuida/authors/db/Author.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app-authors/src/main/java/com/programacion/distribuida/authors/db/BookAuthor.java" beforeDir="false" afterPath="$PROJECT_DIR$/app-authors/src/main/java/com/programacion/distribuida/authors/db/BookAuthor.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app-authors/src/main/java/com/programacion/distribuida/authors/db/BookAuthorId.java" beforeDir="false" afterPath="$PROJECT_DIR$/app-authors/src/main/java/com/programacion/distribuida/authors/db/BookAuthorId.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app-authors/src/main/java/com/programacion/distribuida/authors/repo/AuthorRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/app-authors/src/main/java/com/programacion/distribuida/authors/repo/AuthorRepository.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app-authors/src/main/java/com/programacion/distribuida/authors/rest/AuthorRest.java" beforeDir="false" afterPath="$PROJECT_DIR$/app-authors/src/main/java/com/programacion/distribuida/authors/rest/AuthorRest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app-authors/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/app-authors/src/main/resources/application.properties" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app-books/src/main/java/com/programacion/distribuida/books/clients/AuthorRestClient.java" beforeDir="false" afterPath="$PROJECT_DIR$/app-books/src/main/java/com/programacion/distribuida/books/clients/AuthorRestClient.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app-books/src/main/java/com/programacion/distribuida/books/db/Books.java" beforeDir="false" afterPath="$PROJECT_DIR$/app-books/src/main/java/com/programacion/distribuida/books/db/Books.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app-authors/build.gradle.kts" beforeDir="false" afterPath="$PROJECT_DIR$/app-authors/build.gradle.kts" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app-books/src/main/java/com/programacion/distribuida/books/db/Inventory.java" beforeDir="false" afterPath="$PROJECT_DIR$/app-books/src/main/java/com/programacion/distribuida/books/db/Inventory.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app-books/src/main/java/com/programacion/distribuida/books/dtos/AuthorDto.java" beforeDir="false" afterPath="$PROJECT_DIR$/app-books/src/main/java/com/programacion/distribuida/books/dtos/AuthorDto.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app-books/src/main/java/com/programacion/distribuida/books/dtos/BooksDto.java" beforeDir="false" afterPath="$PROJECT_DIR$/app-books/src/main/java/com/programacion/distribuida/books/dtos/BooksDto.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app-books/src/main/java/com/programacion/distribuida/books/services/impl/BoockServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/app-books/src/main/java/com/programacion/distribuida/books/services/impl/BoockServiceImpl.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app-books/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/app-books/src/main/resources/application.properties" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/docker-compose.yml" beforeDir="false" afterPath="$PROJECT_DIR$/docker-compose.yml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -75,23 +61,23 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.5270888905669113" />
-      <entry key="MS500" value="2.814883447518734" />
-      <entry key="S2" value="4.5826244211855585" />
-      <entry key="S5" value="5.346364973655497" />
-      <entry key="S10" value="5.686255742770147" />
-      <entry key="S30" value="8.50205484726493" />
-      <entry key="S60" value="14.560352482418322" />
-      <entry key="M2" value="22.302563888025773" />
-      <entry key="M5" value="30.905551931292646" />
-      <entry key="M10" value="34.99559669977758" />
-      <entry key="M15" value="36.549917208518565" />
-      <entry key="M30" value="38.21457925714186" />
-      <entry key="H1" value="39.091499429849044" />
-      <entry key="H2" value="39.54171111902417" />
-      <entry key="H4" value="39.76983426058561" />
-      <entry key="D1" value="39.9614961947538" />
-      <entry key="W1" value="39.9944959449105" />
+      <entry key="MS100" value="1.0007562385282882" />
+      <entry key="MS500" value="1.3184903599748206" />
+      <entry key="S2" value="2.5809647144312455" />
+      <entry key="S5" value="3.3062126601239092" />
+      <entry key="S10" value="3.6273899920653183" />
+      <entry key="S30" value="3.869558490515869" />
+      <entry key="S60" value="3.934037282213038" />
+      <entry key="M2" value="4.0167475374931065" />
+      <entry key="M5" value="6.67934280292075" />
+      <entry key="M10" value="14.323022176323873" />
+      <entry key="M15" value="20.198813884239765" />
+      <entry key="M30" value="29.44187768491017" />
+      <entry key="H1" value="35.89673368168313" />
+      <entry key="H2" value="39.71808869356361" />
+      <entry key="H4" value="41.79813253609047" />
+      <entry key="D1" value="43.624262482221916" />
+      <entry key="W1" value="43.94610467127095" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -113,23 +99,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.486778043677098" />
-      <entry key="MS500" value="2.8011832836032147" />
-      <entry key="S2" value="4.576928719224213" />
-      <entry key="S5" value="5.343673572580441" />
-      <entry key="S10" value="5.684809194156119" />
-      <entry key="S30" value="8.501177186712624" />
-      <entry key="S60" value="14.55944888480478" />
-      <entry key="M2" value="22.301742322229938" />
-      <entry key="M5" value="30.905015270290146" />
-      <entry key="M10" value="34.995271691643765" />
-      <entry key="M15" value="36.54968546416254" />
-      <entry key="M30" value="38.214455112002355" />
-      <entry key="H1" value="39.09143513804792" />
-      <entry key="H2" value="39.54167839822807" />
-      <entry key="H4" value="39.769817753872715" />
-      <entry key="D1" value="39.961493423089735" />
-      <entry key="W1" value="39.99449554845243" />
+      <entry key="MS100" value="0.9733904948308599" />
+      <entry key="MS500" value="1.3109320101133195" />
+      <entry key="S2" value="2.576746267616981" />
+      <entry key="S5" value="3.303972404884122" />
+      <entry key="S10" value="3.626146791036275" />
+      <entry key="S30" value="3.869113100842774" />
+      <entry key="S60" value="3.9338104585831566" />
+      <entry key="M2" value="4.0166312363192365" />
+      <entry key="M5" value="6.679250006806242" />
+      <entry key="M10" value="14.322903181085259" />
+      <entry key="M15" value="20.19869576334675" />
+      <entry key="M30" value="29.44178732947393" />
+      <entry key="H1" value="35.8966773712869" />
+      <entry key="H2" value="39.71805721124555" />
+      <entry key="H4" value="41.798115884998744" />
+      <entry key="D1" value="43.62425957349594" />
+      <entry key="W1" value="43.94610425237103" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -172,6 +158,7 @@
           <value>
             <map>
               <entry key="prog-distribuida.app-authors.main" value="STOPPED" />
+              <entry key="prog-distribuida.app-books.main" value="STOPPED" />
             </map>
           </value>
         </entry>
@@ -276,6 +263,7 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="correcion web01" />
-    <option name="LAST_COMMIT_MESSAGE" value="correcion web01" />
+    <MESSAGE value="alineacion con DB" />
+    <option name="LAST_COMMIT_MESSAGE" value="alineacion con DB" />
   </component>
 </project>
