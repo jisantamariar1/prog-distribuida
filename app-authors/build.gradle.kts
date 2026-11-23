@@ -38,6 +38,8 @@ dependencies {
 
     // JSON-B
     implementation("io.quarkus:quarkus-rest-jsonb")
+    //Service Discovery
+    implementation("io.smallrye.reactive:smallrye-mutiny-vertx-consul-client")
 }
 
 tasks.withType<JavaCompile> {

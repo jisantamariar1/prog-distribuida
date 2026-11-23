@@ -5,18 +5,22 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="55031f94-debc-4e32-881a-96330266a424" name="Changes" comment="correccion referencia cíclica">
-      <change beforePath="$PROJECT_DIR$/.idea/dataSources/a9a44348-be27-4051-96d7-ea3059ced269.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources/a9a44348-be27-4051-96d7-ea3059ced269.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app-authors/src/main/java/AuthorsLifecycle.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources.local.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources.local.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app-authors/build.gradle.kts" beforeDir="false" afterPath="$PROJECT_DIR$/app-authors/build.gradle.kts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app-authors/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/app-authors/src/main/resources/application.properties" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app-authors/src/main/resources/db/migration/V1.0.1__crear-tablas-autores.sql" beforeDir="false" afterPath="$PROJECT_DIR$/app-authors/src/main/resources/db/migration/V1.0.1__crear-tablas-autores.sql" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app-authors/src/main/resources/db/migration/V1.0.2__crear-tabla-libros.sql" beforeDir="false" afterPath="$PROJECT_DIR$/app-authors/src/main/resources/db/migration/V1.0.2__crear-tabla-libros.sql" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app-authors/src/main/resources/db/migration/V1.0.3__inventarios.sql" beforeDir="false" afterPath="$PROJECT_DIR$/app-authors/src/main/resources/db/migration/V1.0.3__inventarios.sql" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app-authors/src/main/resources/META-INF/microprofile-config.properties" beforeDir="false" afterPath="$PROJECT_DIR$/app-authors/src/main/resources/META-INF/microprofile-config.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app-books/build.gradle.kts" beforeDir="false" afterPath="$PROJECT_DIR$/app-books/build.gradle.kts" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CopilotPersistence">
+    <persistenceIdMap>
+      <entry key="_/home/labcom/IdeaProjects/prog-distribuida" value="3MVXTUhM5CXlrgGbvWENXfzqGDM" />
+    </persistenceIdMap>
   </component>
   <component name="DatabaseLocalColorSettings">
     <colors>
@@ -45,6 +49,13 @@
       </state>
     </system>
   </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
@@ -54,69 +65,69 @@
     &quot;assignee&quot;: &quot;jisantamariar1&quot;
   }
 }</component>
-  <component name="GithubPullRequestsUISettings">{
-  &quot;selectedUrlAndAccountId&quot;: {
-    &quot;url&quot;: &quot;https://github.com/jisantamariar1/prog-distribuida.git&quot;,
-    &quot;accountId&quot;: &quot;d5d488e5-1c9d-4c28-ac52-aec7f030e9ee&quot;
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/jisantamariar1/prog-distribuida.git",
+    "accountId": "cf0ca87f-db26-45d6-a12f-d3bc6b457662"
   }
-}</component>
+}]]></component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000000515827339" />
-      <entry key="MS500" value="1.0517723850843193" />
-      <entry key="S2" value="1.793128575698674" />
-      <entry key="S5" value="2.380222876488732" />
-      <entry key="S10" value="2.661199505873931" />
-      <entry key="S30" value="2.8799466743405535" />
-      <entry key="S60" value="2.9394521570251118" />
-      <entry key="M2" value="3.010592391678469" />
-      <entry key="M5" value="4.058227120949636" />
-      <entry key="M10" value="8.728057846663436" />
-      <entry key="M15" value="13.967898571344817" />
-      <entry key="M30" value="24.69724643219271" />
-      <entry key="H1" value="33.816307341279625" />
-      <entry key="H2" value="39.800384348221954" />
-      <entry key="H4" value="43.233623259228644" />
-      <entry key="D1" value="46.34777816201393" />
-      <entry key="W1" value="46.90620708955994" />
+      <entry key="MS100" value="1.4192084625216455" />
+      <entry key="MS500" value="3.6348868823945293" />
+      <entry key="S2" value="6.699170432340384" />
+      <entry key="S5" value="8.994070370890077" />
+      <entry key="S10" value="10.405904350944258" />
+      <entry key="S30" value="11.888708543065983" />
+      <entry key="S60" value="12.458847317869276" />
+      <entry key="M2" value="13.803705973466826" />
+      <entry key="M5" value="22.41618173839429" />
+      <entry key="M10" value="36.22224504056251" />
+      <entry key="M15" value="46.74915448455106" />
+      <entry key="M30" value="68.33626142206336" />
+      <entry key="H1" value="90.50339439746946" />
+      <entry key="H2" value="107.8079204499121" />
+      <entry key="H4" value="118.86199086545707" />
+      <entry key="D1" value="129.64688022652706" />
+      <entry key="W1" value="131.65956604061702" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="0.0" />
-      <entry key="S5" value="0.0" />
-      <entry key="S10" value="0.0" />
-      <entry key="S30" value="0.0" />
-      <entry key="S60" value="0.0" />
-      <entry key="M2" value="0.0" />
-      <entry key="M5" value="0.0" />
-      <entry key="M10" value="0.0" />
-      <entry key="M15" value="0.0" />
-      <entry key="M30" value="0.0" />
-      <entry key="H1" value="0.0" />
-      <entry key="H2" value="0.0" />
-      <entry key="H4" value="0.0" />
-      <entry key="D1" value="0.0" />
-      <entry key="W1" value="0.0" />
+      <entry key="MS500" value="5.2854894130209533E-222" />
+      <entry key="S2" value="4.794808889311216E-56" />
+      <entry key="S5" value="7.45261231503827E-23" />
+      <entry key="S10" value="8.634101987930008E-12" />
+      <entry key="S30" value="2.171995749232217E-4" />
+      <entry key="S60" value="0.019227934357497627" />
+      <entry key="M2" value="0.270646528027673" />
+      <entry key="M5" value="2.724182753931917" />
+      <entry key="M10" value="8.507520698050937" />
+      <entry key="M15" value="13.27904245220124" />
+      <entry key="M30" value="21.477785489130518" />
+      <entry key="H1" value="27.683886007070697" />
+      <entry key="H2" value="31.534707404163235" />
+      <entry key="H4" value="33.68427658209128" />
+      <entry key="D1" value="35.60193134566011" />
+      <entry key="W1" value="35.94282852850956" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9592641691314667" />
-      <entry key="MS500" value="1.0430844838413869" />
-      <entry key="S2" value="1.7894279705704663" />
-      <entry key="S5" value="2.3782506546736912" />
-      <entry key="S10" value="2.6600950123841165" />
-      <entry key="S30" value="2.8795477130077054" />
-      <entry key="S60" value="2.939248487753342" />
-      <entry key="M2" value="3.0104883066840706" />
-      <entry key="M5" value="4.058170832795666" />
-      <entry key="M10" value="8.727989455956893" />
-      <entry key="M15" value="13.967820564366644" />
-      <entry key="M30" value="24.69717291163342" />
-      <entry key="H1" value="33.81625553429205" />
-      <entry key="H2" value="39.80035344563207" />
-      <entry key="H4" value="43.23360636492842" />
-      <entry key="D1" value="46.347775127316616" />
-      <entry key="W1" value="46.90620665041094" />
+      <entry key="MS100" value="1.3812865665099185" />
+      <entry key="MS500" value="3.575047893362655" />
+      <entry key="S2" value="6.650861678015383" />
+      <entry key="S5" value="8.965118630271235" />
+      <entry key="S10" value="10.379950010952554" />
+      <entry key="S30" value="11.869529319962929" />
+      <entry key="S60" value="12.464481857683657" />
+      <entry key="M2" value="14.056039287368757" />
+      <entry key="M5" value="25.093513879175084" />
+      <entry key="M10" value="44.6693722914525" />
+      <entry key="M15" value="59.969797352781505" />
+      <entry key="M30" value="89.77016667804112" />
+      <entry key="H1" value="118.15998233859546" />
+      <entry key="H2" value="139.32734198380334" />
+      <entry key="H4" value="152.53817075117075" />
+      <entry key="D1" value="165.24739491044926" />
+      <entry key="W1" value="167.6021904852153" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -124,6 +135,23 @@
   &quot;associatedIndex&quot;: 3
 }</component>
   <component name="ProjectId" id="3MU5yqFoRqmVs9V89eLZXAtPjC5" />
+  <component name="ProjectSessionTemplates">
+    <option name="panelTemplate">
+      <template>
+        <option name="ensembleEnabled" value="true" />
+        <option name="modeId" value="Agent" />
+        <option name="model">
+          <model>
+            <option name="modelType" value="builtin_id" />
+            <option name="modelValue" value="auto" />
+          </model>
+        </option>
+        <option name="targetType" value="BACKGROUND" />
+        <option name="worktreeMode" value="WORKSPACE" />
+      </template>
+    </option>
+    <option name="version" value="1" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
@@ -139,14 +167,25 @@
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
+    "copilot.chat.legacySessionMetadata.migrated": "true",
     "git-widget-placeholder": "master",
     "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
     "project.structure.last.edited": "Modules",
     "project.structure.proportion": "0.15",
-    "project.structure.side.proportion": "0.34399998"
+    "project.structure.side.proportion": "0.34399998",
+    "settings.editor.selected.configurable": "org.jetbrains.plugins.github.ui.GithubSettingsConfigurable"
   }
 }]]></component>
+  <component name="RecentsManager">
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="" />
+    </key>
+  </component>
   <component name="RunDashboard">
     <option name="configurationTypes">
       <set>
@@ -244,8 +283,8 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-jdk-30f59d01ecdd-a9fadf26ba24-intellij.indexing.shared.core-IU-262.12573.28" />
-        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.12573.28" />
+        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.200" />
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-IU-263.7307.200" />
       </set>
     </attachedChunks>
   </component>
