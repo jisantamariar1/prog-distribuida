@@ -7,3 +7,7 @@ CREATE TABLE public.inventory (
 
 INSERT INTO public.inventory (sold, supplied, version, book_isbn) OVERRIDING SYSTEM VALUE
 VALUES (10, 50, 1, '978-0134686097');
+
+ALTER TABLE ONLY public.inventory
+    ADD CONSTRAINT inventory_books_isbn_fk FOREIGN KEY (book_isbn)
+    REFERENCES public.books (isbn);

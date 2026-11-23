@@ -4,13 +4,14 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="55031f94-debc-4e32-881a-96330266a424" name="Changes" comment="alineacion con DB">
-      <change beforePath="$PROJECT_DIR$/.idea/dataSources.local.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources.local.xml" afterDir="false" />
+    <list default="true" id="55031f94-debc-4e32-881a-96330266a424" name="Changes" comment="correccion referencia cíclica">
       <change beforePath="$PROJECT_DIR$/.idea/dataSources/a9a44348-be27-4051-96d7-ea3059ced269.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources/a9a44348-be27-4051-96d7-ea3059ced269.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/dataSources/data_sources_history.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources/data_sources_history.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app-authors/build.gradle.kts" beforeDir="false" afterPath="$PROJECT_DIR$/app-authors/build.gradle.kts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app-books/src/main/java/com/programacion/distribuida/books/db/Inventory.java" beforeDir="false" afterPath="$PROJECT_DIR$/app-books/src/main/java/com/programacion/distribuida/books/db/Inventory.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app-authors/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/app-authors/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app-authors/src/main/resources/db/migration/V1.0.1__crear-tablas-autores.sql" beforeDir="false" afterPath="$PROJECT_DIR$/app-authors/src/main/resources/db/migration/V1.0.1__crear-tablas-autores.sql" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app-authors/src/main/resources/db/migration/V1.0.2__crear-tabla-libros.sql" beforeDir="false" afterPath="$PROJECT_DIR$/app-authors/src/main/resources/db/migration/V1.0.2__crear-tabla-libros.sql" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app-authors/src/main/resources/db/migration/V1.0.3__inventarios.sql" beforeDir="false" afterPath="$PROJECT_DIR$/app-authors/src/main/resources/db/migration/V1.0.3__inventarios.sql" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -61,23 +62,23 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0007562385282882" />
-      <entry key="MS500" value="1.3184903599748206" />
-      <entry key="S2" value="2.5809647144312455" />
-      <entry key="S5" value="3.3062126601239092" />
-      <entry key="S10" value="3.6273899920653183" />
-      <entry key="S30" value="3.869558490515869" />
-      <entry key="S60" value="3.934037282213038" />
-      <entry key="M2" value="4.0167475374931065" />
-      <entry key="M5" value="6.67934280292075" />
-      <entry key="M10" value="14.323022176323873" />
-      <entry key="M15" value="20.198813884239765" />
-      <entry key="M30" value="29.44187768491017" />
-      <entry key="H1" value="35.89673368168313" />
-      <entry key="H2" value="39.71808869356361" />
-      <entry key="H4" value="41.79813253609047" />
-      <entry key="D1" value="43.624262482221916" />
-      <entry key="W1" value="43.94610467127095" />
+      <entry key="MS100" value="1.0000000515827339" />
+      <entry key="MS500" value="1.0517723850843193" />
+      <entry key="S2" value="1.793128575698674" />
+      <entry key="S5" value="2.380222876488732" />
+      <entry key="S10" value="2.661199505873931" />
+      <entry key="S30" value="2.8799466743405535" />
+      <entry key="S60" value="2.9394521570251118" />
+      <entry key="M2" value="3.010592391678469" />
+      <entry key="M5" value="4.058227120949636" />
+      <entry key="M10" value="8.728057846663436" />
+      <entry key="M15" value="13.967898571344817" />
+      <entry key="M30" value="24.69724643219271" />
+      <entry key="H1" value="33.816307341279625" />
+      <entry key="H2" value="39.800384348221954" />
+      <entry key="H4" value="43.233623259228644" />
+      <entry key="D1" value="46.34777816201393" />
+      <entry key="W1" value="46.90620708955994" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -99,23 +100,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9733904948308599" />
-      <entry key="MS500" value="1.3109320101133195" />
-      <entry key="S2" value="2.576746267616981" />
-      <entry key="S5" value="3.303972404884122" />
-      <entry key="S10" value="3.626146791036275" />
-      <entry key="S30" value="3.869113100842774" />
-      <entry key="S60" value="3.9338104585831566" />
-      <entry key="M2" value="4.0166312363192365" />
-      <entry key="M5" value="6.679250006806242" />
-      <entry key="M10" value="14.322903181085259" />
-      <entry key="M15" value="20.19869576334675" />
-      <entry key="M30" value="29.44178732947393" />
-      <entry key="H1" value="35.8966773712869" />
-      <entry key="H2" value="39.71805721124555" />
-      <entry key="H4" value="41.798115884998744" />
-      <entry key="D1" value="43.62425957349594" />
-      <entry key="W1" value="43.94610425237103" />
+      <entry key="MS100" value="0.9592641691314667" />
+      <entry key="MS500" value="1.0430844838413869" />
+      <entry key="S2" value="1.7894279705704663" />
+      <entry key="S5" value="2.3782506546736912" />
+      <entry key="S10" value="2.6600950123841165" />
+      <entry key="S30" value="2.8795477130077054" />
+      <entry key="S60" value="2.939248487753342" />
+      <entry key="M2" value="3.0104883066840706" />
+      <entry key="M5" value="4.058170832795666" />
+      <entry key="M10" value="8.727989455956893" />
+      <entry key="M15" value="13.967820564366644" />
+      <entry key="M30" value="24.69717291163342" />
+      <entry key="H1" value="33.81625553429205" />
+      <entry key="H2" value="39.80035344563207" />
+      <entry key="H4" value="43.23360636492842" />
+      <entry key="D1" value="46.347775127316616" />
+      <entry key="W1" value="46.90620665041094" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -264,6 +265,7 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="correcion web01" />
     <MESSAGE value="alineacion con DB" />
-    <option name="LAST_COMMIT_MESSAGE" value="alineacion con DB" />
+    <MESSAGE value="correccion referencia cíclica" />
+    <option name="LAST_COMMIT_MESSAGE" value="correccion referencia cíclica" />
   </component>
 </project>
