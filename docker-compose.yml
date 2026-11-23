@@ -1,5 +1,5 @@
 services:
-  web03:
+  webPD:
     image: postgres
     restart: always
     environment:
@@ -7,7 +7,7 @@ services:
       POSTGRES_PASSWORD: postgres
       POSTGRES_DB: books-db
     ports:
-      - "5432:5432"
+      - "5433:5432"
 #  adminer:
 #    image: adminer
 #    restart: always

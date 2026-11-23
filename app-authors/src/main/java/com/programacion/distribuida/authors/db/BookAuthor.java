@@ -6,7 +6,7 @@ import lombok.Setter;
 import lombok.ToString;
 
 @Entity
-@Table(name = "book_authors")
+@Table(name = "books_authors", schema = "public")
 @Getter
 @Setter
 @ToString
@@ -15,7 +15,7 @@ public class BookAuthor {
     private BookAuthorId id;
 
     @ManyToOne
-    @JoinColumn(name = "authors_id", insertable = false, updatable = false)
+    @JoinColumn(name = "authors_id", referencedColumnName = "id", nullable = false, insertable = false, updatable = false)
     @ToString.Exclude
-    private  Author author;
+    private Author author;
 }

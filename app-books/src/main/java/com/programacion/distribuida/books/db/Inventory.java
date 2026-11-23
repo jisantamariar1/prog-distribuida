@@ -6,18 +6,24 @@ import lombok.Setter;
 import lombok.ToString;
 
 @Entity
-@Table(name = "inventory")
+@Table(name = "inventory", schema = "public")
 @Getter
 @Setter
 @ToString
 public class Inventory {
     @Id
     @OneToOne
-    @JoinColumn(name = "books_isbn")
+    @JoinColumn(name = "book_isbn", referencedColumnName = "isbn", nullable = false)
     @ToString.Exclude
     private Books book;
 
+    @Column(name = "sold", nullable = false)
     private Integer sold;
 
-    private Integer supplier;
+    @Column(name = "supplied", nullable = false)
+    private Integer supplied;
+
+    @Version
+    @Column(name = "version", nullable = false)
+    private Integer version;
 }

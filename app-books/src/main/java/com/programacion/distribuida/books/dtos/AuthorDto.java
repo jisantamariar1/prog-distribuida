@@ -10,6 +10,6 @@ import lombok.ToString;
 @ToString
 @Builder
 public class AuthorDto {
-    private Integer id;
-    private String isbn;
+    private Long id;
+    private String name;
 }

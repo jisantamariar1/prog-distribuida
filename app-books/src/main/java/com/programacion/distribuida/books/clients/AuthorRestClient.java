@@ -18,7 +18,7 @@ public interface AuthorRestClient {
 
     @GET
     @Path("/{id}")
-    AuthorDto getById(@PathParam("id") Integer id);
+    AuthorDto getById(@PathParam("id") Long id);
 
     @GET
     @Path("/find/{isbn}")

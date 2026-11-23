@@ -9,9 +9,9 @@ import java.util.List;
 
 @ApplicationScoped
 @Transactional
-public class AuthorRepository implements PanacheRepositoryBase<Author, Integer> {
+public class AuthorRepository implements PanacheRepositoryBase<Author, Long> {
     public List<Author> findByBook(String isbn) {
-        var sql = "select o.author from BookAuthor o where o.bookIsbn = ?1";
-        return find(sql, isbn).list();
+        var jpql = "select o.author from BookAuthor o where o.id.booksIsbn = ?1";
+        return find(jpql, isbn).list();
     }
 }

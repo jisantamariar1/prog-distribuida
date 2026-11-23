@@ -6,15 +6,19 @@ import lombok.Setter;
 import lombok.ToString;
 
 @Entity
-@Table(name = "authors")
+@Table(name = "authors", schema = "public")
 @Getter
 @Setter
 @ToString
 public class Author {
     @Id
-    @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private Integer id;
+    @Column(name = "id", nullable = false)
+    private Long id;
 
+    @Column(name = "name", length = 255)
     private String name;
 
+    @Version
+    @Column(name = "version", nullable = false)
+    private Integer version;
 }

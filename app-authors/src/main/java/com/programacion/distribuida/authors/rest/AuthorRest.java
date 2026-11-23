@@ -28,7 +28,7 @@ public class AuthorRest {
 
     @GET
     @Path("/{id}")
-    public Response getById(@PathParam("id") Integer id) {
+    public Response getById(@PathParam("id") Long id) {
         return authorRepository.findByIdOptional(id)
                 .map(author -> Response.ok(author).build())
                 .orElse(Response.status(Response.Status.NOT_FOUND).build());
@@ -36,7 +36,7 @@ public class AuthorRest {
 
     @GET
     @Path("/find/{isbn}")
-    public List<Author> findByBook(@PathParam("isbn") String isbn){
+    public List<Author> findByBook(@PathParam("isbn") String isbn) {
         return authorRepository.findByBook(isbn);
     }
 }
