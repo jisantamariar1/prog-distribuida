@@ -33,7 +33,7 @@ public class AuthorsLifecycle {
     @PostConstruct
     public void construct() {
         String ipAddress="127.0.0.1";
-        String serviceId = "%s:%s:%d".formatted(appName, ipAddress, appPort);
+         serviceId = "%s:%s:%d".formatted(appName, ipAddress, appPort);
 
     }
 

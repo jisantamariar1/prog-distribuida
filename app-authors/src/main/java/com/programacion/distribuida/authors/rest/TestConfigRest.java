@@ -13,7 +13,7 @@ import java.util.Optional;
 public class TestConfigRest {
     //con DI para que la app nos ponga
     @Inject //en quarkus lo podemos omitir
-    @ConfigProperty(name = "quarkus.http.port",defaultValue = "80802")
+    @ConfigProperty(name = "quarkus.http.port",defaultValue = "8082")
     Integer port;
 
     @ConfigProperty(name = "app.name")
