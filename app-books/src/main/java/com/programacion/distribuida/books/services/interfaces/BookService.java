@@ -8,7 +8,7 @@ import java.util.Optional;
 public interface BookService {
     List<BooksDto> findAll();
 
-    Optional<BooksDto> findByOptional(String isbn);
+    BooksDto findByOptional(String isbn);
 
 
 }

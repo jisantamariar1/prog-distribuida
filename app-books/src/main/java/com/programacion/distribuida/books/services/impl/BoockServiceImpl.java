@@ -48,7 +48,7 @@ public class BoockServiceImpl implements BookService {
                 .toList();
     }
 
-    public Optional<BooksDto> findByOptional(String isbn) {
+    public BooksDto findByOptional(String isbn) {
         List<AuthorDto> authors = authorRestClient.findByBook(isbn);
 
         return bookRespository.findByIdOptional(isbn)
@@ -57,6 +57,6 @@ public class BoockServiceImpl implements BookService {
                     it.setAuthors(authors);
                     return it;
 
-                });
+                }).orElse(null);
     }
 }
