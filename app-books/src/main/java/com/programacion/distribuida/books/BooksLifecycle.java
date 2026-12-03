@@ -3,6 +3,7 @@ package com.programacion.distribuida.books;
 import io.quarkus.runtime.ShutdownEvent;
 import io.quarkus.runtime.StartupEvent;
 import io.vertx.core.Vertx;
+import io.vertx.ext.consul.CheckOptions;
 import io.vertx.ext.consul.ConsulClient;
 import io.vertx.ext.consul.ConsulClientOptions;
 import io.vertx.ext.consul.ServiceOptions;
@@ -11,6 +12,8 @@ import jakarta.enterprise.context.ApplicationScoped;
 import jakarta.enterprise.event.Observes;
 import jakarta.inject.Inject;
 import org.eclipse.microprofile.config.inject.ConfigProperty;
+
+import java.net.InetAddress;
 
 @ApplicationScoped
 public class BooksLifecycle {
@@ -33,8 +36,8 @@ public class BooksLifecycle {
 
     String serviceId;
     @PostConstruct
-    public void construct() {
-        String ipAddress="127.0.0.1";
+    public void construct() throws Exception {
+        String ipAddress= InetAddress.getLocalHost().getHostName();
          serviceId = "%s:%s:%d".formatted(appName, ipAddress, appPort);
 
     }
@@ -49,15 +52,21 @@ public class BooksLifecycle {
 
             ConsulClient client = ConsulClient.create(vertx, options);
 
-            String ipAddress = "127.0.0.1";
+            String ipAddress = InetAddress.getLocalHost().getHostName();
 
-            //String serviceId = "%s:%s:%d".formatted(appName, ipAddress, appPort);
+            var checkUrl = "http://%s:%d/ping".formatted(ipAddress, appPort);
+            var checkOptions = new CheckOptions()
+                    .setHttp(checkUrl)
+                    .setInterval("10s")
+                    .setDeregisterAfter("10s")
+                    ;
 
             ServiceOptions serviceOptions = new ServiceOptions()
                     .setName(appName)
                     .setId(serviceId)
                     .setAddress(ipAddress)
-                    .setPort(appPort);
+                    .setPort(appPort)
+                    .setCheckOptions(checkOptions);
 
             client.registerService(serviceOptions)
                     .onSuccess(it ->

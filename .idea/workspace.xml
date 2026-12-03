@@ -5,10 +5,14 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="55031f94-debc-4e32-881a-96330266a424" name="Changes" comment="correccion referencia cíclica">
+      <change afterPath="$PROJECT_DIR$/app-authors/src/main/java/com/programacion/distribuida/authors/rest/PingRest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app-books/src/main/java/com/programacion/distribuida/books/rest/PingRest.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/dataSources.local.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources.local.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/dataSources/data_sources_history.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources/data_sources_history.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app-authors/src/main/java/com/programacion/distribuida/authors/rest/AuthorRest.java" beforeDir="false" afterPath="$PROJECT_DIR$/app-authors/src/main/java/com/programacion/distribuida/authors/rest/AuthorRest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app-authors/src/main/java/AuthorsLifecycle.java" beforeDir="false" afterPath="$PROJECT_DIR$/app-authors/src/main/java/AuthorsLifecycle.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app-books/build.gradle.kts" beforeDir="false" afterPath="$PROJECT_DIR$/app-books/build.gradle.kts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app-books/src/main/java/com/programacion/distribuida/books/BooksLifecycle.java" beforeDir="false" afterPath="$PROJECT_DIR$/app-books/src/main/java/com/programacion/distribuida/books/BooksLifecycle.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app-books/src/main/resources/META-INF/microprofile-config.properties" beforeDir="false" afterPath="$PROJECT_DIR$/app-books/src/main/resources/META-INF/microprofile-config.properties" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app-books/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/app-books/src/main/resources/application.properties" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -117,66 +121,66 @@
   <component name="GithubPullRequestsUISettings"><![CDATA[{
   "selectedUrlAndAccountId": {
     "url": "https://github.com/jisantamariar1/prog-distribuida.git",
-    "accountId": "d5d488e5-1c9d-4c28-ac52-aec7f030e9ee"
+    "accountId": "aaaff22a-2418-417c-9f9c-c04f023e1508"
   }
 }]]></component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="3.356937765875476E-144" />
+      <entry key="S5" value="4.083873204474078E-58" />
+      <entry key="S10" value="2.1491353990692964E-29" />
+      <entry key="S30" value="6.940684581816511E-10" />
+      <entry key="S60" value="9.106289387634767E-5" />
+      <entry key="M2" value="0.03981343365137277" />
+      <entry key="M5" value="1.7895102832368768" />
+      <entry key="M10" value="7.989160609465975" />
+      <entry key="M15" value="16.038481226429433" />
+      <entry key="M30" value="48.342594547803124" />
+      <entry key="H1" value="119.46666623396627" />
+      <entry key="H2" value="222.68956214262187" />
+      <entry key="H4" value="323.1385354057216" />
+      <entry key="D1" value="457.0876450681784" />
+      <entry key="W1" value="486.81065045406234" />
+    </decayedCancelled>
+    <decayedSelected>
       <entry key="MS100" value="1.0" />
       <entry key="MS500" value="1.0" />
       <entry key="S2" value="1.0" />
       <entry key="S5" value="1.0" />
       <entry key="S10" value="1.0" />
-      <entry key="S30" value="1.0000000300577587" />
-      <entry key="S60" value="1.0009525531899643" />
-      <entry key="M2" value="1.2289968815638086" />
-      <entry key="M5" value="8.06721150383187" />
-      <entry key="M10" value="26.86037377803253" />
-      <entry key="M15" value="45.05101566977044" />
-      <entry key="M30" value="91.45744439824793" />
-      <entry key="H1" value="159.49712960819517" />
-      <entry key="H2" value="236.5649746917997" />
-      <entry key="H4" value="300.84892926303445" />
-      <entry key="D1" value="377.31271276189324" />
-      <entry key="W1" value="393.24967982658217" />
-    </decayedCancelled>
-    <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="1.0066919711505277E-193" />
-      <entry key="S5" value="6.326429051680006E-78" />
-      <entry key="S10" value="2.5152393627012645E-39" />
-      <entry key="S30" value="1.3600751164149287E-13" />
-      <entry key="S60" value="3.7368836624694563E-7" />
-      <entry key="M2" value="7.342092686406422E-4" />
-      <entry key="M5" value="0.17736536918353912" />
-      <entry key="M10" value="2.18522018418676" />
-      <entry key="M15" value="5.910833806851483" />
-      <entry key="M30" value="19.543583530020182" />
-      <entry key="H1" value="42.932636978086755" />
-      <entry key="H2" value="69.61218080350288" />
-      <entry key="H4" value="91.21075067271816" />
-      <entry key="D1" value="116.05762784220492" />
-      <entry key="W1" value="121.12846254988209" />
+      <entry key="S30" value="1.0000000104604065" />
+      <entry key="S60" value="1.0001436607452878" />
+      <entry key="M2" value="1.0252934855604618" />
+      <entry key="M5" value="1.7875481280303558" />
+      <entry key="M10" value="3.9510437283986657" />
+      <entry key="M15" value="5.955794796078619" />
+      <entry key="M30" value="12.498738789234562" />
+      <entry key="H1" value="29.744469767362702" />
+      <entry key="H2" value="58.76676795672078" />
+      <entry key="H4" value="88.45223599444996" />
+      <entry key="D1" value="128.54603420355625" />
+      <entry key="W1" value="137.446770613016" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.7320428479728127" />
-      <entry key="MS500" value="0.9395227492140118" />
-      <entry key="S2" value="0.984525173337414" />
-      <entry key="S5" value="0.9937810933225548" />
-      <entry key="S10" value="0.9968856972203758" />
-      <entry key="S30" value="0.9989608496053286" />
-      <entry key="S60" value="1.000433114900342" />
-      <entry key="M2" value="1.2294461008396558" />
-      <entry key="M5" value="8.242567174148068" />
-      <entry key="M10" value="29.034679187891356" />
-      <entry key="M15" value="50.942577304837" />
-      <entry key="M30" value="110.96906071783023" />
-      <entry key="H1" value="202.39397737222595" />
-      <entry key="H2" value="306.1477438488875" />
-      <entry key="H4" value="392.0402746252166" />
-      <entry key="D1" value="493.36620175365084" />
-      <entry key="W1" value="514.377524692787" />
+      <entry key="MS100" value="4.8828124999999995E-4" />
+      <entry key="MS500" value="0.21763764082403103" />
+      <entry key="S2" value="0.6830201283771977" />
+      <entry key="S5" value="0.8585654364377537" />
+      <entry key="S10" value="0.9265880618903709" />
+      <entry key="S30" value="0.9749048666445229" />
+      <entry key="S60" value="0.9876045614017996" />
+      <entry key="M2" value="1.0583552925343849" />
+      <entry key="M5" value="3.567663705476202" />
+      <entry key="M10" value="11.924340403890394" />
+      <entry key="M15" value="21.975768674371423" />
+      <entry key="M30" value="60.818644315024514" />
+      <entry key="H1" value="149.18351519222188" />
+      <entry key="H2" value="281.4293682906565" />
+      <entry key="H4" value="411.57064749186503" />
+      <entry key="D1" value="585.6288375845473" />
+      <entry key="W1" value="624.256682310034" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -240,6 +244,7 @@
 }</component>
   <component name="RecentsManager">
     <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="com.programacion.distribuida.books.rest" />
       <recent name="com.programacion.distribuida.books" />
       <recent name="" />
     </key>
@@ -266,14 +271,14 @@
         <entry key="SpringBootApplicationConfigurationType">
           <value>
             <map>
-              <entry key="CustomersAppMain" value="FAILED" />
+              <entry key="CustomersAppMain" value="STOPPED" />
             </map>
           </value>
         </entry>
       </map>
     </option>
   </component>
-  <component name="RunManager" selected="Gradle.prog-distribuida [:app-authors:quarkusBuild]">
+  <component name="RunManager" selected="Gradle.prog-distribuida [:app-books:quarkusBuild]">
     <configuration name="prog-distribuida [:app-authors:quarkusBuild]" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
       <ExternalSystemSettings>
         <option name="executionName" />
@@ -401,8 +406,8 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Gradle.prog-distribuida [:app-authors:quarkusBuild]" />
         <item itemvalue="Gradle.prog-distribuida [:app-books:quarkusBuild]" />
+        <item itemvalue="Gradle.prog-distribuida [:app-authors:quarkusBuild]" />
         <item itemvalue="Spring Boot.CustomersAppMain" />
       </list>
     </recent_temporary>
@@ -410,8 +415,8 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-jdk-30f59d01ecdd-a9fadf26ba24-intellij.indexing.shared.core-IU-262.12573.28" />
-        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.12573.28" />
+        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.353" />
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-IU-263.7307.353" />
       </set>
     </attachedChunks>
   </component>
