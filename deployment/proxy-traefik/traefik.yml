@@ -1,0 +1,10 @@
+# traefik -api.insecure=true -api..... (podriamos hacer asi pero es muy largo)
+#por eso el archivo de configuracion
+api:
+  insecure: true
+  dashboard: true
+entryPoints:
+  http:
+    address: ":7070"
+  traefik:
+    address: ":8088"
