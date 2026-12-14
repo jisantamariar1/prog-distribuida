@@ -1,0 +1,60 @@
+plugins {
+    id("java")
+    id("io.quarkus") version "3.40.1.1"
+    id("io.freefair.lombok") version "9.8.3"
+}
+
+group = "com.programacion.distribuida"
+version = "unspecified"
+
+repositories {
+    mavenCentral()
+}
+
+val quarkusVersion = "3.40.1.1"
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_25
+    targetCompatibility = JavaVersion.VERSION_25
+}
+
+dependencies {
+    // Quarkus BOM
+    implementation(enforcedPlatform("io.quarkus.platform:quarkus-bom:$quarkusVersion"))
+
+    // CDI
+    implementation("io.quarkus:quarkus-arc")
+    //JPA
+    implementation("io.quarkus:quarkus-hibernate-orm-panache:3.40.1.2")
+    implementation("io.quarkus:quarkus-hibernate-orm:3.40.1.2")
+    implementation("io.quarkus:quarkus-jdbc-postgresql:3.40.1.2")
+
+    // REST
+    implementation("io.quarkus:quarkus-rest")
+
+
+    // JSON-B
+    implementation("io.quarkus:quarkus-rest-jsonb")
+
+    //REST Client
+    implementation("io.quarkus:quarkus-rest-client-jsonb")
+    implementation("io.quarkus:quarkus-rest-client")
+
+
+    //Service Discovery
+    implementation("io.smallrye.reactive:smallrye-mutiny-vertx-consul-client")
+
+    //Load Balancer
+    implementation("io.quarkus:quarkus-smallrye-stork")
+    implementation("io.smallrye.stork:stork-service-discovery-static-list")
+    //registro dinamico con Consul
+    implementation("io.smallrye.stork:stork-service-discovery-consul")
+    implementation("io.quarkus:quarkus-jackson")
+
+
+}
+
+tasks.withType<JavaCompile> {
+    options.encoding = "UTF-8"
+    options.compilerArgs.add("-parameters")
+}
