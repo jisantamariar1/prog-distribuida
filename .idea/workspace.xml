@@ -5,26 +5,13 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="55031f94-debc-4e32-881a-96330266a424" name="Changes" comment="correccion referencia cíclica">
-      <change afterPath="$PROJECT_DIR$/app-customers2/src/main/java/com/programacion/distribuida/customers/CustomersLifecycle.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app-customers2/src/main/java/com/programacion/distribuida/customers/clients/CustomerRestClient.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app-customers2/src/main/java/com/programacion/distribuida/customers/db/Customer.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app-customers2/src/main/java/com/programacion/distribuida/customers/repo/CustomerRepository.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app-customers2/src/main/java/com/programacion/distribuida/customers/rest/CustomerLoadBalancerTestRest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app-customers2/src/main/java/com/programacion/distribuida/customers/rest/CustomerRest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app-customers2/src/main/java/com/programacion/distribuida/customers/rest/PingRest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app-customers2/src/main/resources/META-INF/microprofile-config.properties" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app-customers2/src/main/resources/application.properties" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app-customers2/src/main/resources/customers-db.sql" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/customers-db.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app-authors/src/main/docker/Dockerfile.jvm" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app-books/src/main/docker/Dockerfile.jvm" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/deployment/app-book-store/docker-compose.yml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/dataSources.local.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources.local.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/dataSources/a9a44348-be27-4051-96d7-ea3059ced269.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources/a9a44348-be27-4051-96d7-ea3059ced269.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/dataSources/a9a44348-be27-4051-96d7-ea3059ced269/storage_v2/_src_/database/books-db.gZqJdw/schema/public.abK9xQ.meta" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources/a9a44348-be27-4051-96d7-ea3059ced269/storage_v2/_src_/database/books-db.gZqJdw/schema/public.abK9xQ.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/dataSources/data_sources_history.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources/data_sources_history.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/data_source_mapping.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/data_source_mapping.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/gradle.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/gradle.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/sqldialects.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/sqldialects.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/settings.gradle.kts" beforeDir="false" afterPath="$PROJECT_DIR$/settings.gradle.kts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/deployment/proxy-candy/Caddyfile" beforeDir="false" afterPath="$PROJECT_DIR$/deployment/proxy-caddy/Caddyfile" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/deployment/proxy-candy/readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/deployment/proxy-caddy/readme.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -63,18 +50,18 @@
               <path>
                 <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
                 <item name="prog-distribuida" type="f1a62948:ProjectNode" />
-                <item name="app-customers2" type="2d1252cf:ModuleNode" />
+                <item name="app-books" type="2d1252cf:ModuleNode" />
               </path>
               <path>
                 <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
                 <item name="prog-distribuida" type="f1a62948:ProjectNode" />
-                <item name="app-customers2" type="2d1252cf:ModuleNode" />
+                <item name="app-books" type="2d1252cf:ModuleNode" />
                 <item name="Tasks" type="e4a08cd1:TasksNode" />
               </path>
               <path>
                 <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
                 <item name="prog-distribuida" type="f1a62948:ProjectNode" />
-                <item name="app-customers2" type="2d1252cf:ModuleNode" />
+                <item name="app-books" type="2d1252cf:ModuleNode" />
                 <item name="Tasks" type="e4a08cd1:TasksNode" />
                 <item name="quarkus" type="c8890929:TasksNode$1" />
               </path>
@@ -101,69 +88,69 @@
     &quot;assignee&quot;: &quot;jisantamariar1&quot;
   }
 }</component>
-  <component name="GithubPullRequestsUISettings">{
-  &quot;selectedUrlAndAccountId&quot;: {
-    &quot;url&quot;: &quot;https://github.com/jisantamariar1/prog-distribuida.git&quot;,
-    &quot;accountId&quot;: &quot;d5d488e5-1c9d-4c28-ac52-aec7f030e9ee&quot;
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/jisantamariar1/prog-distribuida.git",
+    "accountId": "2885c73c-8da0-4983-98b1-e3fca0c0b09d"
   }
-}</component>
+}]]></component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="2.2995446790407653E-149" />
-      <entry key="S2" value="7.485658351699934E-38" />
-      <entry key="S5" value="1.8689067463963213E-15" />
-      <entry key="S10" value="5.939601044982701E-8" />
-      <entry key="S30" value="0.007015465857665638" />
-      <entry key="S60" value="0.17620833727181978" />
-      <entry key="M2" value="1.0661985893031356" />
-      <entry key="M5" value="4.028728498833746" />
-      <entry key="M10" value="9.03635462142239" />
-      <entry key="M15" value="15.86705177548727" />
-      <entry key="M30" value="43.2605925913566" />
-      <entry key="H1" value="107.10533947130274" />
-      <entry key="H2" value="225.38995749117097" />
-      <entry key="H4" value="372.5377241647512" />
-      <entry key="D1" value="614.7868600266175" />
-      <entry key="W1" value="675.2121285344687" />
-    </decayedCancelled>
-    <decayedSelected>
       <entry key="MS100" value="1.0" />
       <entry key="MS500" value="1.0" />
       <entry key="S2" value="1.0" />
       <entry key="S5" value="1.0" />
-      <entry key="S10" value="1.0000000000577152" />
-      <entry key="S30" value="1.0008209846412193" />
-      <entry key="S60" value="1.0555788130345047" />
-      <entry key="M2" value="1.476334656363811" />
-      <entry key="M5" value="3.1608708341055176" />
-      <entry key="M10" value="6.412644604300278" />
-      <entry key="M15" value="10.173435957703665" />
-      <entry key="M30" value="20.616515662284865" />
-      <entry key="H1" value="37.532080743436886" />
-      <entry key="H2" value="67.17980968899217" />
-      <entry key="H4" value="105.91362288873471" />
-      <entry key="D1" value="172.1965817834744" />
-      <entry key="W1" value="188.9937847585084" />
+      <entry key="S10" value="1.0" />
+      <entry key="S30" value="1.0000004998662235" />
+      <entry key="S60" value="1.0011577126318563" />
+      <entry key="M2" value="1.0647169479001046" />
+      <entry key="M5" value="2.3755454536565126" />
+      <entry key="M10" value="10.088523206551104" />
+      <entry key="M15" value="22.079103815888995" />
+      <entry key="M30" value="61.047076213667644" />
+      <entry key="H1" value="133.83297330663402" />
+      <entry key="H2" value="261.8170357647287" />
+      <entry key="H4" value="430.0979485000785" />
+      <entry key="D1" value="730.199003243833" />
+      <entry key="W1" value="808.8228215968055" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="5.165261409058331E-183" />
+      <entry key="S5" value="1.216849652057336E-73" />
+      <entry key="S10" value="3.488337214286108E-37" />
+      <entry key="S30" value="7.039463097598674E-13" />
+      <entry key="S60" value="8.392984761116716E-7" />
+      <entry key="M2" value="9.328143429000563E-4" />
+      <entry key="M5" value="0.07388699802817711" />
+      <entry key="M10" value="0.44783874412539826" />
+      <entry key="M15" value="1.2103224898299403" />
+      <entry key="M30" value="6.040658221794344" />
+      <entry key="H1" value="19.87758871323943" />
+      <entry key="H2" value="48.81717275036135" />
+      <entry key="H4" value="90.7082980835673" />
+      <entry key="D1" value="169.9108684224029" />
+      <entry key="W1" value="191.1548143932092" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.004425327676936712" />
-      <entry key="MS500" value="0.33821205776256863" />
-      <entry key="S2" value="0.762600826628142" />
-      <entry key="S5" value="0.8972612425365301" />
-      <entry key="S10" value="0.9472387989358494" />
-      <entry key="S30" value="0.9895515855057416" />
-      <entry key="S60" value="1.2164451435332937" />
-      <entry key="M2" value="2.516134735849216" />
-      <entry key="M5" value="7.1562969924186195" />
-      <entry key="M10" value="15.417390251829517" />
-      <entry key="M15" value="26.009139979088456" />
-      <entry key="M30" value="63.847330381299045" />
-      <entry key="H1" value="144.6099574804723" />
-      <entry key="H2" value="292.54372625052844" />
-      <entry key="H4" value="478.42997068298166" />
-      <entry key="D1" value="786.9774639953062" />
-      <entry key="W1" value="864.2049715298122" />
+      <entry key="MS100" value="0.9330329915368074" />
+      <entry key="MS500" value="0.9862327044933592" />
+      <entry key="S2" value="0.9965402628278678" />
+      <entry key="S5" value="0.9986146661010289" />
+      <entry key="S10" value="0.9993070929904525" />
+      <entry key="S30" value="0.9997694773749002" />
+      <entry key="S60" value="1.0010426869638112" />
+      <entry key="M2" value="1.0655716702732225" />
+      <entry key="M5" value="2.44910751811191" />
+      <entry key="M10" value="10.53480368363185" />
+      <entry key="M15" value="23.285801156322467" />
+      <entry key="M30" value="67.07809305895228" />
+      <entry key="H1" value="153.69494335164538" />
+      <entry key="H2" value="310.614539984167" />
+      <entry key="H4" value="520.7875066155652" />
+      <entry key="D1" value="900.1038914184454" />
+      <entry key="W1" value="999.9766715106147" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -194,6 +181,7 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "Docker.Docker Image.executor": "Run",
     "Gradle.Build prog-distribuida.executor": "Run",
     "Gradle.prog-distribuida [:app-authors:quarkusBuild].executor": "Run",
     "Gradle.prog-distribuida [:app-books:quarkusBuild].executor": "Run",
@@ -215,10 +203,12 @@
     "copilot.chat.legacySessionMetadata.migrated": "true",
     "git-widget-placeholder": "master",
     "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/Users/rey-p/IdeaProjects/prog-distribuida/app-customers2/src/main/resources",
+    "last_opened_file_path": "/home/labcom/IdeaProjects/prog-distribuida/deployment",
     "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
     "project.structure.last.edited": "Modules",
@@ -230,7 +220,11 @@
 }]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
-      <recent name="C:\Users\rey-p\IdeaProjects\prog-distribuida\app-customers2\src\main\resources" />
+      <recent name="$PROJECT_DIR$/deployment" />
+      <recent name="$PROJECT_DIR$/app-customers" />
+      <recent name="$PROJECT_DIR$/app-customers/deployment/app-book-store" />
+      <recent name="$PROJECT_DIR$/app-books/src/main" />
+      <recent name="$PROJECT_DIR$/app-authors/src/main/docker" />
     </key>
     <key name="CopyClassDialog.RECENTS_KEY">
       <recent name="com.programacion.distribuida.customers.rest" />
@@ -270,7 +264,7 @@
       </map>
     </option>
   </component>
-  <component name="RunManager" selected="Gradle.prog-distribuida [:app-customers2:quarkusBuild]">
+  <component name="RunManager" selected="Docker.Docker Image">
     <configuration name="prog-distribuida [:app-authors:quarkusBuild]" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
       <ExternalSystemSettings>
         <option name="executionName" />
@@ -463,11 +457,25 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="Docker Image" type="docker-deploy" factoryName="docker-image" temporary="true" server-name="Docker">
+      <deployment type="docker-image">
+        <settings>
+          <option name="imageTag" value="app-authors:latest" />
+          <option name="containerName" value="" />
+        </settings>
+      </deployment>
+      <method v="2" />
+    </configuration>
+    <configuration default="true" type="docker-deploy" factoryName="docker-image" temporary="true">
+      <deployment type="docker-image" />
+      <method v="2" />
+    </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Gradle.prog-distribuida [:app-customers2:quarkusBuild]" />
+        <item itemvalue="Docker.Docker Image" />
         <item itemvalue="Gradle.prog-distribuida [:app-books:quarkusBuild]" />
         <item itemvalue="Gradle.prog-distribuida [:app-authors:quarkusBuild]" />
+        <item itemvalue="Gradle.prog-distribuida [:app-customers2:quarkusBuild]" />
         <item itemvalue="Spring Boot.CustomersAppMain" />
       </list>
     </recent_temporary>
@@ -475,8 +483,8 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-jdk-30f59d01ecdd-a9fadf26ba24-intellij.indexing.shared.core-IU-262.12573.28" />
-        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.12573.28" />
+        <option value="bundled-jdk-30f59d01ecdd-20b81b3600b3-intellij.indexing.shared.core-IU-263.8311.190" />
+        <option value="bundled-js-predefined-d6986cc7102b-9f26556bf277-JavaScript-IU-263.8311.190" />
       </set>
     </attachedChunks>
   </component>
