@@ -14,6 +14,7 @@ import jakarta.inject.Inject;
 import org.eclipse.microprofile.config.inject.ConfigProperty;
 
 import java.net.InetAddress;
+import java.util.List;
 
 @ApplicationScoped
 public class BooksLifecycle {
@@ -58,14 +59,21 @@ public class BooksLifecycle {
             var checkOptions = new CheckOptions()
                     .setHttp(checkUrl)
                     .setInterval("10s")
-                    .setDeregisterAfter("10s")
-                    ;
+                    .setDeregisterAfter("10s");
+
+            var tags = List.of(
+                    "traefik.enable=true",
+                    "traefik.http.routers.router-app-books.rule=PathPrefix(`/app-books`)",
+                    "traefik.http.routers.router-app-books.middlewares=middleware-books-stipprefix",
+                    "traefik.http.middlewares.middleware-books-stipprefix.stripprefix.prefixes=/app-books"
+            );
 
             ServiceOptions serviceOptions = new ServiceOptions()
                     .setName(appName)
                     .setId(serviceId)
                     .setAddress(ipAddress)
                     .setPort(appPort)
+                    .setTags(tags)
                     .setCheckOptions(checkOptions);
 
             client.registerService(serviceOptions)

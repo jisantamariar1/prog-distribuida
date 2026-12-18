@@ -1,0 +1,21 @@
+GET http://127.0.0.1:8080/books
+Host: app-books
+Accept: application/json
+
+<> 2026-12-18T081757.500.json
+
+###
+GET http://127.0.0.1:8080/authors
+Host: app-authors
+Accept: application/json
+
+<> 2026-12-18T081656.404.txt
+
+###
+GET http://127.0.0.1:8080/authors
+Host: app-authors
+Accept: application/json
+
+<> 2026-12-18T081652.404.txt
+
+###

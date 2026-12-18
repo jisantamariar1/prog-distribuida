@@ -5,13 +5,12 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="55031f94-debc-4e32-881a-96330266a424" name="Changes" comment="correccion referencia cíclica">
-      <change afterPath="$PROJECT_DIR$/app-authors/src/main/docker/Dockerfile.jvm" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app-books/src/main/docker/Dockerfile.jvm" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/deployment/app-book-store/docker-compose.yml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/dataSources.local.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources.local.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/deployment/proxy-candy/Caddyfile" beforeDir="false" afterPath="$PROJECT_DIR$/deployment/proxy-caddy/Caddyfile" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/deployment/proxy-candy/readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/deployment/proxy-caddy/readme.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app-authors/src/main/docker/Dockerfile.jvm" beforeDir="false" afterPath="$PROJECT_DIR$/app-authors/src/main/docker/Dockerfile.jvm" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app-authors/src/main/java/AuthorsLifecycle.java" beforeDir="false" afterPath="$PROJECT_DIR$/app-authors/src/main/java/AuthorsLifecycle.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app-books/src/main/java/com/programacion/distribuida/books/BooksLifecycle.java" beforeDir="false" afterPath="$PROJECT_DIR$/app-books/src/main/java/com/programacion/distribuida/books/BooksLifecycle.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/deployment/app-book-store/docker-compose.yml" beforeDir="false" afterPath="$PROJECT_DIR$/deployment/app-book-store/docker-compose.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/deployment/proxy-traefik/traefik.yml" beforeDir="false" afterPath="$PROJECT_DIR$/deployment/proxy-traefik/traefik.yml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -46,6 +45,24 @@
               <path>
                 <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
                 <item name="prog-distribuida" type="f1a62948:ProjectNode" />
+              </path>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="prog-distribuida" type="f1a62948:ProjectNode" />
+                <item name="app-authors" type="2d1252cf:ModuleNode" />
+              </path>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="prog-distribuida" type="f1a62948:ProjectNode" />
+                <item name="app-authors" type="2d1252cf:ModuleNode" />
+                <item name="Tasks" type="e4a08cd1:TasksNode" />
+              </path>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="prog-distribuida" type="f1a62948:ProjectNode" />
+                <item name="app-authors" type="2d1252cf:ModuleNode" />
+                <item name="Tasks" type="e4a08cd1:TasksNode" />
+                <item name="quarkus" type="c8890929:TasksNode$1" />
               </path>
               <path>
                 <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
@@ -88,12 +105,12 @@
     &quot;assignee&quot;: &quot;jisantamariar1&quot;
   }
 }</component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/jisantamariar1/prog-distribuida.git",
-    "accountId": "2885c73c-8da0-4983-98b1-e3fca0c0b09d"
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/jisantamariar1/prog-distribuida.git&quot;,
+    &quot;accountId&quot;: &quot;834b2b11-d4b5-4253-b2bc-50a9690af815&quot;
   }
-}]]></component>
+}</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
       <entry key="MS100" value="1.0" />
@@ -101,56 +118,56 @@
       <entry key="S2" value="1.0" />
       <entry key="S5" value="1.0" />
       <entry key="S10" value="1.0" />
-      <entry key="S30" value="1.0000004998662235" />
-      <entry key="S60" value="1.0011577126318563" />
-      <entry key="M2" value="1.0647169479001046" />
-      <entry key="M5" value="2.3755454536565126" />
-      <entry key="M10" value="10.088523206551104" />
-      <entry key="M15" value="22.079103815888995" />
-      <entry key="M30" value="61.047076213667644" />
-      <entry key="H1" value="133.83297330663402" />
-      <entry key="H2" value="261.8170357647287" />
-      <entry key="H4" value="430.0979485000785" />
-      <entry key="D1" value="730.199003243833" />
-      <entry key="W1" value="808.8228215968055" />
+      <entry key="S30" value="1.0000000000025464" />
+      <entry key="S60" value="1.0000041280527634" />
+      <entry key="M2" value="1.005629765449949" />
+      <entry key="M5" value="1.5693875899963954" />
+      <entry key="M10" value="5.336459224671016" />
+      <entry key="M15" value="12.34926328075099" />
+      <entry key="M30" value="43.72374964675732" />
+      <entry key="H1" value="116.44847221507722" />
+      <entry key="H2" value="252.62994048856584" />
+      <entry key="H4" value="444.1901549367069" />
+      <entry key="D1" value="817.6867251193371" />
+      <entry key="W1" value="921.130857969276" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
-      <entry key="S2" value="5.165261409058331E-183" />
-      <entry key="S5" value="1.216849652057336E-73" />
-      <entry key="S10" value="3.488337214286108E-37" />
-      <entry key="S30" value="7.039463097598674E-13" />
-      <entry key="S60" value="8.392984761116716E-7" />
-      <entry key="M2" value="9.328143429000563E-4" />
-      <entry key="M5" value="0.07388699802817711" />
-      <entry key="M10" value="0.44783874412539826" />
-      <entry key="M15" value="1.2103224898299403" />
-      <entry key="M30" value="6.040658221794344" />
-      <entry key="H1" value="19.87758871323943" />
-      <entry key="H2" value="48.81717275036135" />
-      <entry key="H4" value="90.7082980835673" />
-      <entry key="D1" value="169.9108684224029" />
-      <entry key="W1" value="191.1548143932092" />
+      <entry key="S2" value="7.197274515333844E-246" />
+      <entry key="S5" value="1.3100216772426989E-98" />
+      <entry key="S10" value="1.6147039253868997E-49" />
+      <entry key="S30" value="8.639342781683713E-17" />
+      <entry key="S60" value="1.3144015277638817E-8" />
+      <entry key="M2" value="1.626697411809566E-4" />
+      <entry key="M5" value="0.05409157275825953" />
+      <entry key="M10" value="0.5087767004630843" />
+      <entry key="M15" value="1.214830572600104" />
+      <entry key="M30" value="3.9829069976857396" />
+      <entry key="H1" value="13.0423872433018" />
+      <entry key="H2" value="37.61826463329612" />
+      <entry key="H4" value="79.8218153448389" />
+      <entry key="D1" value="171.62236583272352" />
+      <entry key="W1" value="198.13145679497012" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9330329915368074" />
-      <entry key="MS500" value="0.9862327044933592" />
-      <entry key="S2" value="0.9965402628278678" />
-      <entry key="S5" value="0.9986146661010289" />
-      <entry key="S10" value="0.9993070929904525" />
-      <entry key="S30" value="0.9997694773749002" />
-      <entry key="S60" value="1.0010426869638112" />
-      <entry key="M2" value="1.0655716702732225" />
-      <entry key="M5" value="2.44910751811191" />
-      <entry key="M10" value="10.53480368363185" />
-      <entry key="M15" value="23.285801156322467" />
-      <entry key="M30" value="67.07809305895228" />
-      <entry key="H1" value="153.69494335164538" />
-      <entry key="H2" value="310.614539984167" />
-      <entry key="H4" value="520.7875066155652" />
-      <entry key="D1" value="900.1038914184454" />
-      <entry key="W1" value="999.9766715106147" />
+      <entry key="MS100" value="1.2321766005516518E-11" />
+      <entry key="MS500" value="0.006578616825065746" />
+      <entry key="S2" value="0.2847958443055287" />
+      <entry key="S5" value="0.6050809208225117" />
+      <entry key="S10" value="0.7778694754407783" />
+      <entry key="S30" value="0.9196775316949185" />
+      <entry key="S60" value="0.9590022772166861" />
+      <entry key="M2" value="0.9850424160580014" />
+      <entry key="M5" value="1.613937939913888" />
+      <entry key="M10" value="5.837672546651758" />
+      <entry key="M15" value="13.556749559648532" />
+      <entry key="M30" value="47.69866855406636" />
+      <entry key="H1" value="129.47977033291193" />
+      <entry key="H2" value="290.232677191557" />
+      <entry key="H4" value="523.9953264655596" />
+      <entry key="D1" value="989.3030306935792" />
+      <entry key="W1" value="1119.2613124019554" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -161,7 +178,8 @@
   <component name="ProjectSessionTemplates">
     <option name="panelTemplate">
       <template>
-        <option name="fusionEnabled" value="false" />
+        <option name="ensembleEnabled" value="true" />
+        <option name="ensembleTierId" value="balance" />
         <option name="modeId" value="Agent" />
         <option name="model">
           <model>
@@ -182,10 +200,14 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "Docker.Docker Image.executor": "Run",
+    "Docker.app-book-store.authors: Compose Deployment.executor": "Run",
+    "Docker.app-book-store.books: Compose Deployment.executor": "Run",
     "Gradle.Build prog-distribuida.executor": "Run",
     "Gradle.prog-distribuida [:app-authors:quarkusBuild].executor": "Run",
     "Gradle.prog-distribuida [:app-books:quarkusBuild].executor": "Run",
     "Gradle.prog-distribuida [:app-customers2:quarkusBuild].executor": "Run",
+    "HTTP Request.rest-api_2 | #1.executor": "Run",
+    "HTTP Request.rest-api_2 | #2.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "Quarkus.prog-distribuida.app-authors.main.executor": "Run",
     "Quarkus.prog-distribuida.app-books.main.executor": "Run",
@@ -245,6 +267,14 @@
     </option>
     <option name="configurationStatuses">
       <map>
+        <entry key="HttpClient.HttpRequestRunConfigurationType">
+          <value>
+            <map>
+              <entry key="rest-api_2 | #1" value="STOPPED" />
+              <entry key="rest-api_2 | #2" value="STOPPED" />
+            </map>
+          </value>
+        </entry>
         <entry key="QuarkusRunConfigurationType">
           <value>
             <map>
@@ -254,17 +284,10 @@
             </map>
           </value>
         </entry>
-        <entry key="SpringBootApplicationConfigurationType">
-          <value>
-            <map>
-              <entry key="CustomersAppMain" value="STOPPED" />
-            </map>
-          </value>
-        </entry>
       </map>
     </option>
   </component>
-  <component name="RunManager" selected="Docker.Docker Image">
+  <component name="RunManager" selected="Gradle.prog-distribuida [:app-authors:quarkusBuild]">
     <configuration name="prog-distribuida [:app-authors:quarkusBuild]" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
       <ExternalSystemSettings>
         <option name="executionName" />
@@ -315,29 +338,10 @@
       <GradleCoverageDisabled>false</GradleCoverageDisabled>
       <method v="2" />
     </configuration>
-    <configuration name="prog-distribuida [:app-customers2:quarkusBuild]" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
-      <ExternalSystemSettings>
-        <option name="executionName" />
-        <option name="externalProjectPath" value="$PROJECT_DIR$" />
-        <option name="externalSystemIdString" value="GRADLE" />
-        <option name="scriptParameters" />
-        <option name="taskDescriptions">
-          <list />
-        </option>
-        <option name="taskNames">
-          <list>
-            <option value=":app-customers2:quarkusBuild" />
-          </list>
-        </option>
-        <option name="vmOptions" />
-      </ExternalSystemSettings>
-      <ExternalSystemDebugServerProcess>true</ExternalSystemDebugServerProcess>
-      <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
-      <ExternalSystemDebugDisabled>false</ExternalSystemDebugDisabled>
-      <DebugAllEnabled>false</DebugAllEnabled>
-      <RunAsTest>false</RunAsTest>
-      <GradleProfilingDisabled>false</GradleProfilingDisabled>
-      <GradleCoverageDisabled>false</GradleCoverageDisabled>
+    <configuration name="rest-api_2 | #1" type="HttpClient.HttpRequestRunConfigurationType" factoryName="HTTP Request" temporary="true" nameIsGenerated="true" path="$APPLICATION_CONFIG_DIR$/scratches/rest-api_2.http" executionIdentifier="#1" runType="Run single request">
+      <method v="2" />
+    </configuration>
+    <configuration name="rest-api_2 | #2" type="HttpClient.HttpRequestRunConfigurationType" factoryName="HTTP Request" temporary="true" nameIsGenerated="true" path="$APPLICATION_CONFIG_DIR$/scratches/rest-api_2.http" executionIdentifier="#2" index="2" runType="Run single request">
       <method v="2" />
     </configuration>
     <configuration default="true" type="JetRunConfigurationType">
@@ -444,39 +448,36 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="CustomersAppMain" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
-      <module name="prog-distribuida.app-customers.main" />
-      <option name="SPRING_BOOT_MAIN_CLASS" value="com.programacion.distribuida.customers.CustomersAppMain" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="com.programacion.distribuida.customers.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
+    <configuration default="true" type="docker-deploy" factoryName="docker-compose.yml" temporary="true">
+      <deployment type="docker-compose.yml" />
+      <method v="2" />
     </configuration>
-    <configuration name="Docker Image" type="docker-deploy" factoryName="docker-image" temporary="true" server-name="Docker">
+    <configuration default="true" type="docker-deploy" factoryName="docker-image" temporary="true">
       <deployment type="docker-image">
+        <settings />
+      </deployment>
+      <method v="2" />
+    </configuration>
+    <configuration name="app-book-store.authors: Compose Deployment" type="docker-deploy" factoryName="docker-compose.yml" temporary="true" server-name="Docker">
+      <deployment type="docker-compose.yml">
         <settings>
-          <option name="imageTag" value="app-authors:latest" />
-          <option name="containerName" value="" />
+          <option name="services">
+            <list>
+              <option value="authors" />
+            </list>
+          </option>
+          <option name="sourceFilePath" value="deployment/app-book-store/docker-compose.yml" />
         </settings>
       </deployment>
       <method v="2" />
     </configuration>
-    <configuration default="true" type="docker-deploy" factoryName="docker-image" temporary="true">
-      <deployment type="docker-image" />
-      <method v="2" />
-    </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Docker.Docker Image" />
-        <item itemvalue="Gradle.prog-distribuida [:app-books:quarkusBuild]" />
         <item itemvalue="Gradle.prog-distribuida [:app-authors:quarkusBuild]" />
-        <item itemvalue="Gradle.prog-distribuida [:app-customers2:quarkusBuild]" />
-        <item itemvalue="Spring Boot.CustomersAppMain" />
+        <item itemvalue="Gradle.prog-distribuida [:app-books:quarkusBuild]" />
+        <item itemvalue="HTTP Request.rest-api_2 | #2" />
+        <item itemvalue="HTTP Request.rest-api_2 | #1" />
+        <item itemvalue="Docker.app-book-store.authors: Compose Deployment" />
       </list>
     </recent_temporary>
   </component>

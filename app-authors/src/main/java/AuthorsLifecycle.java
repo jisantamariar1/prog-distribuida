@@ -12,6 +12,8 @@ import jakarta.inject.Inject;
 import org.eclipse.microprofile.config.inject.ConfigProperty;
 
 import java.net.InetAddress;
+import java.util.List;
+
 
 @ApplicationScoped
 public class AuthorsLifecycle {
@@ -56,14 +58,21 @@ public class AuthorsLifecycle {
             var checkOptions = new CheckOptions()
                     .setHttp(checkUrl)
                     .setInterval("10s")
-                    .setDeregisterAfter("10s")
-                    ;
+                    .setDeregisterAfter("10s");
+
+            var tags = List.of(
+                    "traefik.enable=true",
+                    "traefik.http.routers.router-app-authors.rule=PathPrefix(`/app-authors`)",
+                    "traefik.http.routers.router-app-authors.middlewares=middleware-authors-stipprefix",
+                    "traefik.http.middlewares.middleware-authors-stipprefix.stripprefix.prefixes=/app-authors"
+            );
 
             ServiceOptions serviceOptions = new ServiceOptions()
                     .setName("app-authors")
                     .setId(serviceId)
                     .setAddress("127.0.0.1")
                     .setPort(appPort)
+                    .setTags(tags)
                     .setCheckOptions(checkOptions);
 
             client.registerService(serviceOptions)

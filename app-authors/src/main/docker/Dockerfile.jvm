@@ -1,5 +1,5 @@
 #-- crear la imagen
-# docker build -f src/main/docker/Dockerfile.jvm -t quarkus-app-jvm .
+# docker build -f src/main/docker/Dockerfile.jvm -t app-authors .
 #listar las imagenes
 # docker images ls
 #correr la imagen
