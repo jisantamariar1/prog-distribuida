@@ -70,7 +70,7 @@ public class AuthorsLifecycle {
             ServiceOptions serviceOptions = new ServiceOptions()
                     .setName("app-authors")
                     .setId(serviceId)
-                    .setAddress("127.0.0.1")
+                    .setAddress(ipAddress)
                     .setPort(appPort)
                     .setTags(tags)
                     .setCheckOptions(checkOptions);
